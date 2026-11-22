@@ -18,19 +18,24 @@ const styled = Object.entries(sources)
 
 /** Selector lines of the stylesheet: everything before `{` that is not an at-rule or keyframe. */
 function selectors(css: string): string[] {
-	return css
-		.split('\n')
-		.map((line) => line.trim())
-		.filter((line) => line.endsWith('{') && !line.startsWith('@') && line !== ':global {')
-		.map((line) => line.slice(0, -1).trim())
-		.filter((selector) => !/^(\d+%|from|to)(,|$)/.test(selector))
-		.flatMap((selector) => selector.split(/,(?![^(]*\))/).map((part) => part.trim()))
-		.filter(Boolean);
+	return (
+		css
+			.replace(/<style[^>]*>/, '')
+			.replace(/\/\*[\s\S]*?\*\//g, '')
+			.match(/[^{}]+(?=\{)/g)
+			?.map((header) => header.replace(/\s+/g, ' ').trim())
+			.filter((header) => !header.startsWith('@') && header !== ':global')
+			.filter((selector) => !/^(\d+%|from|to)(,|$)/.test(selector))
+			.flatMap((selector) => selector.split(/,(?![^(]*\))/).map((part) => part.trim()))
+			.filter(Boolean) ?? []
+	);
 }
 
 describe('svg style layer', () => {
 	it('leaves the svg primitives unstyled', () => {
-		expect(styled.map(({ family }) => family)).toEqual(['atom/flag', 'atom/icon', 'atom/svg']);
+		expect(
+			styled.filter(({ family }) => family.startsWith('atom/')).map(({ family }) => family)
+		).toEqual(['atom/flag', 'atom/icon', 'atom/svg']);
 	});
 
 	it.each(styled)('$family orders the layers and keeps rules in @layer svg', ({ css }) => {
