@@ -1,6 +1,7 @@
 import type { RecipeSvgShorts } from '$stylist/svg/interface/recipe/svg-shorts';
 import type { ContractSvgPlayback } from '$stylist/svg/interface/contract/svg-playback';
 import type { SvgPlaybackSnapshot } from '$stylist/svg/type/object/svg-playback-snapshot';
+import { unique } from '$stylist/theme/function/script/collection/unique';
 
 export function createSvgShortsState(getProps: () => RecipeSvgShorts) {
 	const props = $derived(getProps());
@@ -15,7 +16,7 @@ export function createSvgShortsState(getProps: () => RecipeSvgShorts) {
 		available: false
 	});
 	const stops = $derived(
-		[...new Set(props.stops ?? [])]
+		unique(props.stops ?? [])
 			.filter((time) => Number.isFinite(time) && time > 0 && time <= props.duration)
 			.sort((a, b) => a - b)
 	);
