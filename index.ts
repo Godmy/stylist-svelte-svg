@@ -10,15 +10,19 @@ export {
 	SvgPolygon,
 	SvgPolyline,
 	SvgRect,
-	SvgText
+	SvgShorts,
+	SvgText,
+	SvgTimeline
 } from './component';
 export {
 	TOKEN_FLAG_REGISTRY,
 	TOKEN_ICON_REGISTRY,
-	TOKEN_ICON_SIZE
+	TOKEN_ICON_SIZE,
+	svgShortDemo
 } from './const';
 export {
 	buildSvgMarkup,
+	createSvgPlayback,
 	escapeAttr,
 	isIconName,
 	joinClasses,
@@ -28,10 +32,15 @@ export {
 	resolveSize
 } from './function';
 export type {
+	SvgPlaybackSnapshot,
+	SvgTimelineTrack,
 	TokenIconName,
 	TokenIconSize
 } from './type';
 export type {
+	BehaviorSvgPlayback,
+	BehaviorSvgPreview,
+	ContractSvgPlayback,
 	RecipeFlag,
 	RecipeIcon,
 	RecipeSvg,
@@ -42,7 +51,11 @@ export type {
 	RecipeSvgPolygon,
 	RecipeSvgPolyline,
 	RecipeSvgRect,
+	RecipeSvgShorts,
 	RecipeSvgText,
+	RecipeSvgTimeline,
 	SlotIcon,
-	SlotSvgName
+	SlotSvgName,
+	SlotSvgShorts,
+	SlotSvgTimeline
 } from './interface';

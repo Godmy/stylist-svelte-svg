@@ -4,6 +4,7 @@ export {
 	resolveIconSvg
 } from './async';
 export { isIconName } from './check';
+export { createSvgPlayback } from './create';
 export {
 	buildSvgMarkup,
 	escapeAttr,

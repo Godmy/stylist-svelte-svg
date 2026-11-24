@@ -12,3 +12,7 @@ export {
 	SvgRect,
 	SvgText
 } from './atom';
+export {
+	SvgShorts,
+	SvgTimeline
+} from './molecule';

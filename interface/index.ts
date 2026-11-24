@@ -1,5 +1,10 @@
 /** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
 export type {
+	BehaviorSvgPlayback,
+	BehaviorSvgPreview
+} from './behavior';
+export type { ContractSvgPlayback } from './contract';
+export type {
 	RecipeFlag,
 	RecipeIcon,
 	RecipeSvg,
@@ -10,9 +15,13 @@ export type {
 	RecipeSvgPolygon,
 	RecipeSvgPolyline,
 	RecipeSvgRect,
-	RecipeSvgText
+	RecipeSvgShorts,
+	RecipeSvgText,
+	RecipeSvgTimeline
 } from './recipe';
 export type {
 	SlotIcon,
-	SlotSvgName
+	SlotSvgName,
+	SlotSvgShorts,
+	SlotSvgTimeline
 } from './slot';
