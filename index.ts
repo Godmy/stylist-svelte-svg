@@ -56,6 +56,5 @@ export type {
 	RecipeSvgTimeline,
 	SlotIcon,
 	SlotSvgName,
-	SlotSvgShorts,
 	SlotSvgTimeline
 } from './interface';

@@ -22,6 +22,5 @@ export type {
 export type {
 	SlotIcon,
 	SlotSvgName,
-	SlotSvgShorts,
 	SlotSvgTimeline
 } from './slot';
