@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-  <title>stylist</title>
-  <circle cx="12" cy="12" r="7"/>
-  <path d="M12 5v14M5 12h14"/>
-  <path d="m8 8 8 8M16 8l-8 8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>Stylist</title>
+  <rect width="128" height="128" rx="32" fill="#f06436"/>
+  <path d="M91 37H51L38 50L51 63H77L90 76L77 89H37" stroke="#fffaf3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
