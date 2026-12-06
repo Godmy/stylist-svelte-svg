@@ -9,8 +9,8 @@
 
 ```svelte
 <script lang="ts">
-  import SvgShorts from '$stylist/svg/component/molecule/svg-shorts/index.svelte';
-  import { svgShortDemo } from '$stylist/svg/const/object/svg-short-demo';
+	import SvgShorts from '$stylist/svg/component/molecule/svg-shorts/index.svelte';
+	import { svgShortDemo } from '$stylist/svg/const/object/svg-short-demo';
 </script>
 
 <SvgShorts {...svgShortDemo} caption="Сборка дома" />
@@ -21,7 +21,7 @@
   не очищает произвольные пользовательские SVG. Используйте уникальные ID или
   `data-*` атрибуты для нескольких экземпляров на странице.
 - `tracks` — массив `{ selector, keyframes, at?, duration, easing?, transformOrigin?,
-  transformBox? }`. Селекторы ограничены этим SVG, `keyframes` соответствуют WAAPI,
+transformBox? }`. Селекторы ограничены этим SVG, `keyframes` соответствуют WAAPI,
   времена заданы в миллисекундах. Сумма `at + duration` должна укладываться в длительность
   сцены. Дорожки с `fill: both` удерживают первый и последний кадр; для одного CSS-свойства
   одного элемента используйте одну дорожку. Геометрия и цвета статического SVG должны
