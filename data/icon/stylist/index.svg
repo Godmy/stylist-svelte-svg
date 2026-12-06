@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
   <title>Stylist</title>
-  <rect width="128" height="128" rx="32" fill="#f06436"/>
-  <path d="M91 37H51L38 50L51 63H77L90 76L77 89H37" stroke="#fffaf3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="128" height="128" rx="32" fill="var(--color-icon-brand, #f06436)"/>
+  <path d="M91 37H51L38 50L51 63H77L90 76L77 89H37" stroke="var(--color-icon-on-brand, #fffaf3)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
