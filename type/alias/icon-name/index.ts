@@ -329,6 +329,7 @@ export type TokenIconName =
 	| 'field-highlighter'
 	| 'file'
 	| 'file-browser'
+	| 'file-check'
 	| 'file-code'
 	| 'file-input'
 	| 'file-list-item'
