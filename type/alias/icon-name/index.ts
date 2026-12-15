@@ -54,6 +54,7 @@ export type TokenIconName =
 	| 'atomic-principles-showcase'
 	| 'attachment'
 	| 'attachment-preview'
+	| 'audience'
 	| 'audio'
 	| 'audio-player'
 	| 'audio-slider'
