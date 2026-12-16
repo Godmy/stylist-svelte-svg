@@ -664,6 +664,7 @@ export type TokenIconName =
 	| 'science'
 	| 'scratch'
 	| 'script'
+	| 'scrum'
 	| 'search'
 	| 'search-bar'
 	| 'search-suggestion'
