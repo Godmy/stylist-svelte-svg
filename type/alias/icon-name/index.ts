@@ -619,6 +619,7 @@ export type TokenIconName =
 	| 'promo-banner'
 	| 'props-editor'
 	| 'prototype-shop'
+	| 'publishing'
 	| 'quote-request'
 	| 'radio-group'
 	| 'radius'
