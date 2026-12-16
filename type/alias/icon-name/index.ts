@@ -407,7 +407,7 @@ export type TokenIconName =
 	| 'html'
 	| 'icon'
 	| 'icons'
-	| 'idef-zero'
+	| 'idef'
 	| 'image'
 	| 'image-gallery'
 	| 'image-with-caption'
