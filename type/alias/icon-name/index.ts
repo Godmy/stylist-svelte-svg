@@ -83,6 +83,7 @@ export type TokenIconName =
 	| 'binoculars'
 	| 'blender'
 	| 'blockquote'
+	| 'blog'
 	| 'blog-article'
 	| 'blur'
 	| 'boat'
