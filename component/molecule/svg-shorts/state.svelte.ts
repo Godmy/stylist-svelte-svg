@@ -1,7 +1,7 @@
 import type { RecipeSvgShorts } from '$stylist/svg/interface/recipe/svg-shorts';
 import type { ContractSvgPlayback } from '$stylist/svg/interface/contract/svg-playback';
 import type { SvgPlaybackSnapshot } from '$stylist/svg/type/object/svg-playback-snapshot';
-import { unique } from '$stylist/theme/function/script/collection/unique';
+import { unique } from '$stylist/theme/function/collection/unique';
 
 export function createSvgShortsState(getProps: () => RecipeSvgShorts) {
 	const props = $derived(getProps());
