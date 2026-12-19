@@ -1,9 +1,12 @@
+import { useMessage } from '$stylist/localization/function/hook/use-message';
+import { SVG_SVG_SHORTS_MESSAGE } from '$stylist/svg/const/record/svg-shorts-message';
 import type { RecipeSvgShorts } from '$stylist/svg/interface/recipe/svg-shorts';
 import type { ContractSvgPlayback } from '$stylist/svg/interface/contract/svg-playback';
 import type { SvgPlaybackSnapshot } from '$stylist/svg/type/object/svg-playback-snapshot';
 import { unique } from '$stylist/theme/function/collection/unique';
 
 export function createSvgShortsState(getProps: () => RecipeSvgShorts) {
+	const t = useMessage(SVG_SVG_SHORTS_MESSAGE);
 	const props = $derived(getProps());
 	let controller = $state.raw<ContractSvgPlayback | null>(null);
 	let hintDismissed = $state(false);
@@ -22,12 +25,12 @@ export function createSvgShortsState(getProps: () => RecipeSvgShorts) {
 	);
 	const next = $derived(stops.find((time) => time > snapshot.time + 0.5));
 	const labels = $derived({
-		play: props.labels?.play ?? 'Play',
-		pause: props.labels?.pause ?? 'Pause',
-		replay: props.labels?.replay ?? 'Replay',
-		seek: props.labels?.seek ?? 'Position',
-		next: props.labels?.next ?? 'Next step',
-		reducedMotion: props.labels?.reducedMotion ?? 'Reduced motion is enabled'
+		play: props.labels?.play ?? t('play'),
+		pause: props.labels?.pause ?? t('pause'),
+		replay: props.labels?.replay ?? t('replay'),
+		seek: props.labels?.seek ?? t('seek'),
+		next: props.labels?.next ?? t('next'),
+		reducedMotion: props.labels?.reducedMotion ?? t('reducedMotion')
 	});
 	const disabled = $derived(
 		!controller || !snapshot.available || snapshot.reducedMotion || snapshot.duration <= 0

@@ -1,4 +1,8 @@
 <script lang="ts">
+	import { useMessage } from '$stylist/localization/function/hook/use-message';
+	import { SVG_SVG_SHORTS_MESSAGE } from '$stylist/svg/const/record/svg-shorts-message';
+	const t = useMessage(SVG_SVG_SHORTS_MESSAGE);
+
 	import type { RecipeSvgShorts } from '$stylist/svg/interface/recipe/svg-shorts';
 	import SvgTimeline from '$stylist/svg/component/molecule/svg-timeline/index.svelte';
 	import createSvgShortsState from '$stylist/svg/component/molecule/svg-shorts/state.svelte';
@@ -35,7 +39,9 @@
 			<button
 				type="button"
 				class="c-svg-shorts__preview"
-				aria-label={props.label ? `${state.labels.play}: ${props.label}` : state.labels.play}
+				aria-label={props.label
+					? t('previewLabel', { play: state.labels.play, label: props.label })
+					: state.labels.play}
 				aria-describedby={props.hint ? hintId : undefined}
 				disabled={state.disabled}
 				onfocus={state.startPreview}

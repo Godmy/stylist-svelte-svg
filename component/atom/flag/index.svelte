@@ -1,4 +1,8 @@
 <script lang="ts">
+	import { useMessage } from '$stylist/localization/function/hook/use-message';
+	import { SVG_FLAG_MESSAGE } from '$stylist/svg/const/record/flag-message';
+	const t = useMessage(SVG_FLAG_MESSAGE);
+
 	import createFlagState from '$stylist/svg/component/atom/flag/state.svelte';
 	import Svg from '$stylist/svg/component/atom/svg/index.svelte';
 	import type { RecipeFlag } from '$stylist/svg/interface/recipe/flag';
@@ -14,7 +18,7 @@
 		<Svg
 			svg={state.svg}
 			size={state.size}
-			aria-label={state.fallback ? `${state.fallback} flag` : 'Flag'}
+			aria-label={state.fallback ? t('named', { name: state.fallback }) : t('flag')}
 		/>
 	{:else}
 		<span class="flag__fallback">{state.fallback}</span>
