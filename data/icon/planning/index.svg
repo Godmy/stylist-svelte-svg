@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>planning</title>
+  <circle cx="4.5" cy="19.5" r="1.8"/>
+  <circle cx="11" cy="13" r="1.8"/>
+  <path d="m5.8 18.2 3.9-3.9M12.8 13H17"/>
+  <path d="M17 21V3l4.5 2.5L17 8"/>
+</svg>

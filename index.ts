@@ -15,6 +15,8 @@ export {
 	SvgTimeline
 } from './component';
 export {
+	SVG_FLAG_MESSAGE,
+	SVG_SVG_SHORTS_MESSAGE,
 	TOKEN_FLAG_REGISTRY,
 	TOKEN_ICON_REGISTRY,
 	TOKEN_ICON_SIZE,
