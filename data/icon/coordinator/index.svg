@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>coordinator</title>
+  <circle cx="12" cy="12" r="2.8"/>
+  <circle cx="12" cy="3.8" r="1.8"/>
+  <circle cx="4.9" cy="16.1" r="1.8"/>
+  <circle cx="19.1" cy="16.1" r="1.8"/>
+  <path d="M12 5.6v3.6M6.5 15.2l3.1-1.8M17.5 15.2l-3.1-1.8"/>
+  <path d="M8.4 4.6a8.2 8.2 0 0 0-4.6 7.8M15.6 4.6a8.2 8.2 0 0 1 4.6 7.8M8.2 19.3a8.2 8.2 0 0 0 7.6 0"/>
+</svg>
