@@ -233,7 +233,7 @@ flowchart LR
 | `modules/business/stuff` — stylist-svelte-stuff                       |      4 |            0 |             4 |
 | `modules/design-system` — stylist-svelte-design-system (localization) |      3 |            0 |             5 |
 | `modules/business/sakartvelo` — stylist-svelte--sakartvelo            |      3 |            1 |             2 |
-| `modules/prototype/presentation` — stylist-svelte-prezi               |      2 |            0 |             2 |
+| `modules/prototype/presentation` — stylist-svelte-presentation        |      2 |            0 |             2 |
 | `modules/business/yoga` — stylist-svelte-yoga                         |      2 |            0 |             4 |
 | `modules/customer/auth` — stylist-svelte-auth                         |      2 |            0 |             2 |
 | `modules/business/wbd` — stylist-svelte-wbd                           |      2 |            1 |             1 |
