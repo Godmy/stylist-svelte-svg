@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-  <title>pattern</title>
+  <title>relevance-tree</title>
   <circle cx="12" cy="4" r="2"/>
   <path d="M10.8 5.6 5 13M12 6v10M13.2 5.6 19 11"/>
   <rect x="3.5" y="13" width="3" height="8" rx="0.5"/>
