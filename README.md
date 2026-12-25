@@ -10,7 +10,7 @@
 | [design-token](../design-token/README.md): size/tone/shape и controls | Canonical CSS names по SVG-014 согласовать с theme; optional overrides не становятся глобальными токенами автоматически |
 | [typography](../typography/README.md): SlotTypography | Проверить фактическое применение props RecipeIcon: тип сам по себе не применяет стили |
 | [html](../html/README.md): story/layer contracts и foreign root | HtmlSvg принимает Snippet; SvgNode и HtmlNode сохраняют отдельные контракты |
-| [layout](../layout/README.md), [localization](../localization/README.md): Icon/Flag consumers | API композиции и доступные имена, включая selector/switcher |
+| [layout](../../layout/layout/README.md), [localization](../localization/README.md): Icon/Flag consumers | API композиции и доступные имена, включая selector/switcher |
 
 Сначала исправляются resolver/markup/playback defects с регрессиями, затем helper addresses и CSS-контракты. Исторические 47 passed и XML-разбор assets от 2026-12-18 не подтверждают browser geometry/accessibility. При обновлении README tests/compiler/browser/build/generation не запускались.
 
