@@ -78,7 +78,7 @@ transformBox? }`. Селекторы ограничены этим SVG, `keyfram
 2. Из `stylist-svelte` выполните `node scripts/write-icon-names.mjs`. Скрипт перегенерирует union `TokenIconName` в `type/alias/icon-name`. Тест `test/unit/icon-name` падает, пока тип и файлы расходятся, и перечисляет недостающие имена.
 3. Используйте иконку с числовым размером: `<Icon name="arrow-left" size={20} />`.
 
-В панели доменов `visualization` используются `chart`, `graph`, `diagram`, `map`, `timeline`, `hierarchy`, `matrix` и `indicator`. Размер в панели — 16 px. Значки самих модулей загружаются отдельно из `sandbox/domain/data/icon/module`.
+Для каждого домена из `visualization.domains` в `modules.json` нужна одноимённая иконка. Тест `test/render/icon` проверяет весь список в размере панели 16 px. Значки самих модулей загружаются отдельно из `sandbox/domain/data/icon/module`.
 
 ## Icon API
 

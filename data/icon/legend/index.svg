@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>legend</title>
+  <rect x="2.5" y="4" width="19" height="16" rx="2"/>
+  <circle cx="7.25" cy="9" r="1.75" fill="currentColor" stroke="none"/>
+  <rect x="5.5" y="13.25" width="3.5" height="3.5" rx=".4" fill="currentColor" stroke="none"/>
+  <path d="M12 9h6m-6 6h4"/>
+</svg>

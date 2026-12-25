@@ -5,6 +5,7 @@ import type { ComponentProps } from 'svelte';
 import { TOKEN_ICON_SIZE } from '$stylist/svg/const/record/icon-size';
 import { resolveIconSvg } from '$stylist/svg/function/async/resolve-icon-svg';
 import { isIconName } from '$stylist/svg/function/check/icon-name';
+import { readFileSync } from 'node:fs';
 
 // The first lazy import of an svg can outlast waitFor's 1s default in a full run; load it once here.
 beforeAll(async () => {
@@ -24,10 +25,13 @@ async function renderSvg(props: ComponentProps<typeof Icon>) {
 
 it('renders distinct visualization domain icons at sidebar size without a fallback', async () => {
 	const shapes = new Set<string>();
-	for (const name of [
-		'chart', 'graph', 'diagram', 'map', 'timeline', 'hierarchy', 'matrix', 'indicator'
-	] as const) {
-		expect(isIconName(name)).toBe(true);
+	const registry = JSON.parse(readFileSync('modules.json', 'utf8')) as {
+		visualization: { domains: string[] };
+	};
+	const names = registry.visualization.domains;
+	expect(names.length).toBeGreaterThan(0);
+	for (const name of names) {
+		if (!isIconName(name)) throw new Error(`Missing visualization icon: ${name}`);
 		const svg = await renderSvg({ name, size: 16 });
 		expect(svg.getAttribute('viewBox')).toBe('0 0 24 24');
 		expect(svg.getAttribute('width')).toBe('16px');
