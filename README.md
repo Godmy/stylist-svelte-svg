@@ -78,6 +78,8 @@ transformBox? }`. Селекторы ограничены этим SVG, `keyfram
 2. Из `stylist-svelte` выполните `node scripts/write-icon-names.mjs`. Скрипт перегенерирует union `TokenIconName` в `type/alias/icon-name`. Тест `test/unit/icon-name` падает, пока тип и файлы расходятся, и перечисляет недостающие имена.
 3. Используйте иконку с числовым размером: `<Icon name="arrow-left" size={20} />`.
 
+В панели доменов `visualization` используются `chart`, `graph`, `diagram`, `map`, `timeline`, `hierarchy`, `matrix` и `indicator`. Размер в панели — 16 px. Значки самих модулей загружаются отдельно из `sandbox/domain/data/icon/module`.
+
 ## Icon API
 
 - `size`: `TokenIconSize` — число пикселей или токен из `TOKEN_ICON_SIZE` (`xs` 12, `sm` 16, `md` 20, `lg` 24, `xl` 32, `2xl` 40). Без значения берётся `md`. Svg всегда получает `width`/`height`, поэтому в flex-строке он не схлопнется в 0.

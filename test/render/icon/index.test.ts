@@ -4,6 +4,7 @@ import Icon from '$stylist/svg/component/atom/icon/index.svelte';
 import type { ComponentProps } from 'svelte';
 import { TOKEN_ICON_SIZE } from '$stylist/svg/const/record/icon-size';
 import { resolveIconSvg } from '$stylist/svg/function/async/resolve-icon-svg';
+import { isIconName } from '$stylist/svg/function/check/icon-name';
 
 // The first lazy import of an svg can outlast waitFor's 1s default in a full run; load it once here.
 beforeAll(async () => {
@@ -20,6 +21,26 @@ async function renderSvg(props: ComponentProps<typeof Icon>) {
 	await waitFor(() => expect(view.container.querySelector('svg')).toBeTruthy(), { timeout: 3000 });
 	return view.container.querySelector('svg')!;
 }
+
+it('renders distinct visualization domain icons at sidebar size without a fallback', async () => {
+	const shapes = new Set<string>();
+	for (const name of [
+		'chart', 'graph', 'diagram', 'map', 'timeline', 'hierarchy', 'matrix', 'indicator'
+	] as const) {
+		expect(isIconName(name)).toBe(true);
+		const svg = await renderSvg({ name, size: 16 });
+		expect(svg.getAttribute('viewBox')).toBe('0 0 24 24');
+		expect(svg.getAttribute('width')).toBe('16px');
+		expect(svg.getAttribute('stroke')).toBe('currentColor');
+		const drawing = Array.from(svg.children)
+			.filter((element) => element.localName !== 'title')
+			.map((element) => element.outerHTML)
+			.join('');
+		expect(drawing).not.toBe('');
+		expect(shapes.has(drawing), name).toBe(false);
+		shapes.add(drawing);
+	}
+});
 
 describe('Icon size', () => {
 	it.each(Object.entries(TOKEN_ICON_SIZE))('token %s renders %ipx', async (token, pixels) => {
