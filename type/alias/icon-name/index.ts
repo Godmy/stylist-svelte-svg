@@ -401,6 +401,7 @@ export type TokenIconName =
 	| 'grip-vertical'
 	| 'hand'
 	| 'handshake'
+	| 'header'
 	| 'heading'
 	| 'heart'
 	| 'heatmap'
