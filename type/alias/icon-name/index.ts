@@ -818,6 +818,7 @@ export type TokenIconName =
 	| 'token-text'
 	| 'tokens'
 	| 'tool-button'
+	| 'toolbar'
 	| 'toolbars'
 	| 'toolbars-molecule'
 	| 'tools'
