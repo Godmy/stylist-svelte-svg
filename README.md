@@ -88,7 +88,7 @@ transformBox? }`. Селекторы ограничены этим SVG, `keyfram
 2. Из `stylist-svelte` выполните `node scripts/write-icon-names.mjs`. Скрипт перегенерирует union `TokenIconName` в `type/alias/icon-name`. Тест `test/unit/icon-name` падает, пока тип и файлы расходятся, и перечисляет недостающие имена.
 3. Используйте иконку с числовым размером: `<Icon name="arrow-left" size={20} />`.
 
-Для каждого домена из `visualization.domains` в `modules.json` нужна одноимённая иконка. Тест `test/render/icon` проверяет весь список в размере панели 16 px. Значки самих модулей загружаются отдельно из `sandbox/domain/data/icon/module`.
+Для каждого домена из `visualization.domains` и `school.domains` в `modules.json` нужна одноимённая иконка. Тест `test/render/icon` проверяет весь список в размере панели 16 px. Значки самих модулей загружаются отдельно из `sandbox/domain/data/icon/module`.
 
 ## Icon API
 
@@ -160,11 +160,11 @@ The default Icon color follows `--color-icon-primary`, emitted by the theme reso
 
 | Кластер / joint      | Состав                                                                                                                                             |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `data/icon`          | 880 файлов `index.svg`; имена синхронизируются с TokenIconName                                                                                     |
+| `data/icon`          | 920 файлов `index.svg`; имена синхронизируются с TokenIconName                                                                                     |
 | `data/flag`          | 10 файлов: cn, de, es, fr, gb, it, jp, kr, ru, us; registry добавляет alias uk → gb                                                                |
 | `const/record`       | `icon-registry`, `flag-registry`: ленивые Vite-загрузчики raw SVG; `icon-size`: шесть размеров xs…2xl                                              |
 | `const/object`       | `svg-short-demo`: сериализуемая сцена сборки дома с тремя дорожками                                                                                |
-| `type/alias`         | `icon-name`: сгенерированный union 880 имён; `icon-size`: ключ размера либо number                                                                 |
+| `type/alias`         | `icon-name`: сгенерированный union 920 имён; `icon-size`: ключ размера либо number                                                                 |
 | `type/object`        | `svg-timeline-track`, `svg-playback-snapshot`                                                                                                      |
 | `interface/behavior` | `svg-playback`, `svg-preview`                                                                                                                      |
 | `interface/slot`     | `icon`, `svg-name`, `svg-timeline`                                                                                                                 |

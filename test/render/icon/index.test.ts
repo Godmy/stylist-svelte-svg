@@ -23,15 +23,15 @@ async function renderSvg(props: ComponentProps<typeof Icon>) {
 	return view.container.querySelector('svg')!;
 }
 
-it('renders distinct visualization domain icons at sidebar size without a fallback', async () => {
+it('renders distinct visualization and school domain icons at sidebar size without a fallback', async () => {
 	const shapes = new Set<string>();
 	const registry = JSON.parse(readFileSync('modules.json', 'utf8')) as {
-		visualization: { domains: string[] };
+		[key in 'visualization' | 'school']: { domains: string[] };
 	};
-	const names = registry.visualization.domains;
+	const names = [...registry.visualization.domains, ...registry.school.domains];
 	expect(names.length).toBeGreaterThan(0);
 	for (const name of names) {
-		if (!isIconName(name)) throw new Error(`Missing visualization icon: ${name}`);
+		if (!isIconName(name)) throw new Error(`Missing domain icon: ${name}`);
 		const svg = await renderSvg({ name, size: 16 });
 		expect(svg.getAttribute('viewBox')).toBe('0 0 24 24');
 		expect(svg.getAttribute('width')).toBe('16px');
