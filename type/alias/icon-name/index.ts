@@ -239,6 +239,7 @@ export type TokenIconName =
 	| 'comments'
 	| 'commerce'
 	| 'communication'
+	| 'compare'
 	| 'comparison-card'
 	| 'compass'
 	| 'component'
