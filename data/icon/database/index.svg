@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>database</title>
+  <ellipse cx="12" cy="5" rx="8" ry="2.7"/>
+  <path d="M4 5v14c0 1.5 3.6 2.7 8 2.7s8-1.2 8-2.7V5"/>
+  <path d="M4 9.7c0 1.5 3.6 2.7 8 2.7s8-1.2 8-2.7"/>
+  <path d="M4 14.4c0 1.5 3.6 2.7 8 2.7s8-1.2 8-2.7"/>
+</svg>
