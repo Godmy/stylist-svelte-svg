@@ -6,6 +6,7 @@ export type TokenIconName =
 	| 'accessibility'
 	| 'accessibility-toolbar'
 	| 'accordion'
+	| 'account'
 	| 'action-segmented-control'
 	| 'active'
 	| 'activity'
