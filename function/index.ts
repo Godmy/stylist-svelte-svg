@@ -5,6 +5,7 @@ export {
 } from './async';
 export { isIconName } from './check';
 export { createSvgPlayback } from './create';
+export { resolveSegmentMidpoint } from './resolve';
 export {
 	buildSvgMarkup,
 	escapeAttr,
@@ -12,3 +13,10 @@ export {
 	normalizeIconName,
 	resolveSize
 } from './script';
+export {
+	serializeArcPath,
+	serializeBezierPath,
+	serializeStepPath,
+	serializeStraightPath,
+	serializeTrajectoryPath
+} from './serialize';

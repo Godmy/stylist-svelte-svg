@@ -3,7 +3,9 @@ export {
 	Flag,
 	Icon,
 	Svg,
+	SvgArrowMarker,
 	SvgCircle,
+	SvgConnection,
 	SvgGroup,
 	SvgLine,
 	SvgPath,
@@ -31,13 +33,21 @@ export {
 	normalizeIconName,
 	resolveFlagSvg,
 	resolveIconSvg,
-	resolveSize
+	resolveSegmentMidpoint,
+	resolveSize,
+	serializeArcPath,
+	serializeBezierPath,
+	serializeStepPath,
+	serializeStraightPath,
+	serializeTrajectoryPath
 } from './function';
 export type {
 	SvgPlaybackSnapshot,
 	SvgTimelineTrack,
 	TokenIconName,
-	TokenIconSize
+	TokenIconSize,
+	TokenSvgArrowShape,
+	TokenSvgTrajectory
 } from './type';
 export type {
 	BehaviorSvgPlayback,
@@ -46,7 +56,9 @@ export type {
 	RecipeFlag,
 	RecipeIcon,
 	RecipeSvg,
+	RecipeSvgArrowMarker,
 	RecipeSvgCircle,
+	RecipeSvgConnection,
 	RecipeSvgGroup,
 	RecipeSvgLine,
 	RecipeSvgPath,
@@ -57,6 +69,8 @@ export type {
 	RecipeSvgText,
 	RecipeSvgTimeline,
 	SlotIcon,
+	SlotSvgBezierBend,
 	SlotSvgName,
+	SlotSvgSegment,
 	SlotSvgTimeline
 } from './interface';

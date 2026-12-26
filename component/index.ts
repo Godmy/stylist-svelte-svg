@@ -3,6 +3,7 @@ export {
 	Flag,
 	Icon,
 	Svg,
+	SvgArrowMarker,
 	SvgCircle,
 	SvgGroup,
 	SvgLine,
@@ -13,6 +14,7 @@ export {
 	SvgText
 } from './atom';
 export {
+	SvgConnection,
 	SvgShorts,
 	SvgTimeline
 } from './molecule';

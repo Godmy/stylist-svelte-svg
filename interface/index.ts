@@ -8,7 +8,9 @@ export type {
 	RecipeFlag,
 	RecipeIcon,
 	RecipeSvg,
+	RecipeSvgArrowMarker,
 	RecipeSvgCircle,
+	RecipeSvgConnection,
 	RecipeSvgGroup,
 	RecipeSvgLine,
 	RecipeSvgPath,
@@ -21,6 +23,8 @@ export type {
 } from './recipe';
 export type {
 	SlotIcon,
+	SlotSvgBezierBend,
 	SlotSvgName,
+	SlotSvgSegment,
 	SlotSvgTimeline
 } from './slot';

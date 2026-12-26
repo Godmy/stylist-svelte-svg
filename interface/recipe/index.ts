@@ -2,7 +2,9 @@
 export type { RecipeFlag } from './flag';
 export type { RecipeIcon } from './icon';
 export type { RecipeSvg } from './svg';
+export type { RecipeSvgArrowMarker } from './svg-arrow-marker';
 export type { RecipeSvgCircle } from './svg-circle';
+export type { RecipeSvgConnection } from './svg-connection';
 export type { RecipeSvgGroup } from './svg-group';
 export type { RecipeSvgLine } from './svg-line';
 export type { RecipeSvgPath } from './svg-path';
