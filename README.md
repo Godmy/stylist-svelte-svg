@@ -72,6 +72,16 @@ transformBox? }`. Селекторы ограничены этим SVG, `keyfram
 пошаговый режим. После добавления компонентов Дмитрий запускает `yarn stylist:manifest`
 из корня workspace для обновления экспортов и каталога; агенты не пересобирают `dist`.
 
+## Связи и стрелки
+
+- `component/molecule/svg-connection` — связь между двумя точками (`x1`, `y1`, `x2`, `y2`): путь, пунктир,
+  стрелка, область наведения. На ней собраны связи доменов erd, idef, graph и workspace; подписи и смысл добавляют они.
+- Цвет и толщину задают `color` и `strokeWidth` либо CSS-переменные `--svg-connection-color` и
+  `--svg-connection-width`. Для состояний (наведение, активность) используйте переменные: props важнее них.
+- `component/atom/svg-arrow-marker` — стрелка. Она берёт `currentColor` из своей группы, поэтому держите её в одной
+  группе с линией; `id` должен быть уникален в документе.
+- `function/serialize/*-path` — пути `straight`, `bezier`, `step`, `arc`; `function/resolve/segment-midpoint` — середина для подписи.
+
 ## Как добавить иконку
 
 1. Положите файл `data/icon/<name>/index.svg`. `<name>` пишется в kebab-case, например `arrow-left`. Нужны `viewBox="0 0 24 24"` и `stroke="currentColor"`, без `width`/`height`, как у соседних иконок.
