@@ -321,6 +321,7 @@ export type TokenIconName =
 	| 'download-card'
 	| 'drag-drop-file-upload'
 	| 'draggable-card'
+	| 'dragon'
 	| 'drawer'
 	| 'drawing-surface'
 	| 'duplicate'
