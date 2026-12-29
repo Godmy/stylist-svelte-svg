@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>slide-collection</title>
+  <rect x="3" y="3.5" width="9" height="7" rx="1.5"/>
+  <rect x="3" y="13.5" width="9" height="7" rx="1.5"/>
+  <path d="M15.5 5.5H21M15.5 8.5h3"/>
+  <path d="M15.5 15.5H21M15.5 18.5h3"/>
+</svg>

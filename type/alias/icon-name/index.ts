@@ -732,6 +732,8 @@ export type TokenIconName =
 	| 'skalar'
 	| 'skeletons'
 	| 'slack'
+	| 'slide-collection'
+	| 'slide-editor'
 	| 'slider'
 	| 'slider-with-input'
 	| 'sliders'
