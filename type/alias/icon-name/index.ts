@@ -355,6 +355,8 @@ export type TokenIconName =
 	| 'feedback'
 	| 'feedback-organism'
 	| 'field-highlighter'
+	| 'figure-growth'
+	| 'figure-stage'
 	| 'file'
 	| 'file-browser'
 	| 'file-check'
