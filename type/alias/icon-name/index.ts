@@ -532,6 +532,7 @@ export type TokenIconName =
 	| 'menus'
 	| 'menus-molecule'
 	| 'merge'
+	| 'message'
 	| 'message-bubble'
 	| 'message-circle'
 	| 'message-composer'
