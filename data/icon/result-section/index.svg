@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>result-section</title>
+  <path d="M4 2.5h16M4 21.5h16"/>
+  <rect x="2" y="6" width="20" height="12" rx="1.5" fill="currentColor" fill-opacity=".14"/>
+  <path d="M10 9v6l5-3Z" fill="currentColor"/>
+</svg>
