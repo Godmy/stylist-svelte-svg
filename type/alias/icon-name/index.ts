@@ -674,6 +674,7 @@ export type TokenIconName =
 	| 'profile'
 	| 'progress'
 	| 'promo-banner'
+	| 'prop'
 	| 'props-editor'
 	| 'prototype-shop'
 	| 'publishing'
