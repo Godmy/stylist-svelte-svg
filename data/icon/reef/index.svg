@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>reef</title>
+  <path d="M10 7.5c2.3-3.7 7.5-3.7 10.5 0-3 3.7-8.2 3.7-10.5 0ZM10 7.5 6.5 4.7v5.6Z" />
+  <path d="M17 7h.01" />
+  <path d="M3 21h18M7.5 21v-7M7.5 18.5H4.5V15.5M7.5 17h3v-2.5M16 21v-5.5M16 19h3v-2.5" />
+</svg>

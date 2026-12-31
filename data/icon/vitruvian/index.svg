@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>vitruvian</title>
+  <circle cx="12" cy="12" r="9.5" />
+  <rect x="5.3" y="5.3" width="13.4" height="13.4" rx="0" />
+  <circle cx="12" cy="8.3" r="1.2" />
+  <path d="M8 11.2h8M12 9.5v4.5M9.8 18.5 12 14l2.2 4.5" />
+</svg>
