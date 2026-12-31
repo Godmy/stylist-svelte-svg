@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <title>chat-workbench</title>
+  <rect x="1.75" y="3.5" width="20.5" height="17" rx="2.5"/>
+  <path d="M7.5 3.5v17M17 3.5v17"/>
+  <path d="M4.6 7.5h.01M4.6 11h.01M4.6 14.5h.01" stroke-width="2.2"/>
+  <rect x="9.75" y="6.75" width="4" height="3.25" rx="1.1" fill="currentColor" fill-opacity=".14"/>
+  <rect x="10.75" y="12.5" width="4" height="3.25" rx="1.1" fill="currentColor" fill-opacity=".3"/>
+  <path d="M19.6 7.5h.01M19.6 11h.01"/>
+</svg>
